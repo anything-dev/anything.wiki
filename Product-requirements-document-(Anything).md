@@ -28,7 +28,8 @@ Since we need to index files and track changes, it' s impossible to manage the w
 #### Properties
 
 * Name: the name of library
-* Remaining space [optional]: The remaining space on the disk where the repository is located.
+* Total space [optional]: The total space on the disk where the repository is located.
+* Available Space [optional]: The available space on the disk where the repository is located.
 * Location: A local path such as `/root/anything/library`, or a remote address `anything://example.com/library-name`.
 * Status: The current status of the repository. such as `Online`, `Indexing (40/150)`, `Offline`.
 
