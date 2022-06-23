@@ -23,7 +23,7 @@ Since we need to index files and track changes, it' s impossible to manage the w
 
 > **Pending issues**
 > * Whether the search function can be used across libraries?
-> * Whether to allow the creation of nested libraries?
+> * Allow to create nested libraries?
 
 #### Properties
 
