@@ -59,3 +59,26 @@ A collection of files or directories.
 
 ## Search
 
+# UI
+
+## Sidebar
+
+* Libraries
+* Tags
+* New Librarys
+* Favorites
+
+## Toolbar
+
+* Sort As
+* Layout
+* Search
+* Filter
+* Icon size
+* Breadcrumb
+* History Back/Forward
+
+## Infomation
+
+
+
